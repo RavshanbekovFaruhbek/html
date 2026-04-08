@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.continer{
+    display: flex;
+    background-color: rgba(45, 42, 42, 0.686);
+    line-height: 70px;
+    justify-content: space-around;
+}
+nav{
+    display: flex;
+}
+a{
+    color: white;
+    background-color: rgba(0, 0, 0, 0.455);
+    text-decoration: dashed;
+}
+.LOGO{
+    color: white;
+}
+span{
+    font-size: 30px;
+}
+h1{
+    font-size: 40px;
+    font-family: monospace;
+}
+.box1{
+    width: 300px;
+    background-color: rgba(142, 140, 140, 0.35);
+    color: rgba(136, 135, 135, 0.643);
+    height: 300px;
+}
+h4{
+    color: chocolate;
+    text-align: end;
+}
+.box2{
+    width: 630px;
+    background-color: rgba(0, 0, 0, 0.662);
+    height: 300px;
+}
+.continer2{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+.one{
+    align-self: center;
+    line-height:250px;
+    text-align: center;
+    color: white;
+}
+.two{
+    font-size: 17px;
+}
+.continer3{
+    display: flex;
+    justify-content: center;
+}
+.box3{
+    width: 250px;
+}
+h3{
+    width: 90px;
+    line-height: 90px;
+    background-color: rgba(0, 0, 0, 0.662);
+    color: white;
+    text-align: center;
+}
+.box4{
+    width: 250px;
+}
+.box5{
+    width: 250px;
+}
+
+.test{
+    display:block;
+    float: left;
+    margin-left: 5px;
+}
+h5{
+    font-size: 20px;
+    width: 215px;
+    line-height: 100px;
+    background-color: rgba(0, 0, 0, 0.662);
+    color: white;
+    text-align: center;
+}
+.continer4{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.three{
+    font-size: 20px;
+}
+.box6{
+    width: 250px;
+    border: solid 1px;
+}
+.box7{
+    width: 250px;
+}
+.box8{
+    width: 250px;
+}
+.box9{
+    width: 250px;
+}
+.continer5{
+    display: flex;
+    background-color: rgba(27, 26, 26, 0.666);
+    color: white;
+    line-height: 130px;
+    justify-content: space-around;
+}
