@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.continer{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: repeat(4, 1fr);
+    gap: 10px;
+    height: 50%;
+
+}
+.box{
+    background-color: blue;
+
+}
+.one{
+    grid-column: 1 / 4;
+    background-color: rgb(255, 187, 0);
+}
+.two{
+   grid-row: 2 / 4;
+   background-color: rgb(255, 106, 0);
+}
+.three{
+    grid-row: 2 / 2;
+    grid-column: 2 / 4;
+    background-color: red;
+}
+.four{
+    background-color: purple;
+}
+.fifty{
+    background-color: purple;
+}
+.six{
+    grid-row: 4 / 4;
+    grid-column: 1 / 4;
+    background-color: rgb(255, 187, 0);
+}

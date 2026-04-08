@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.continer{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+}
+
+.box{
+    background-color: rgb(5, 5, 74);
+    height: 100px;
+}
+
+.one{
+    grid-row: 2 / 3;
+}
+.two{
+    
+}
+.three{
+
+}
+.four{
+
+}
+.fifty{
+
+}
+.six{
+
+}

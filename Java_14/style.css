@@ -1,0 +1,41 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.continer{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+}
+.box{
+
+}
+.one{
+    background-image: url(https://avatars.mds.yandex.net/i?id=24b98432ce31f9681d3c6ceb19e0bb0a3aee17e2-4571306-images-thumbs&n=13);
+    width: 200px;
+    height: 200px;
+    background-size: cover;
+}
+.two{
+    background-image: url(https://avatars.mds.yandex.net/i?id=c0a93e8bb0b42e7f663e1a44b7ecf50d2c3918d4-5657629-images-thumbs&n=13);
+
+    background-size: cover;
+}
+.three{
+    background-image: url(https://avatars.mds.yandex.net/i?id=8d2273351e097a850d1ee5bb9f4514690d85b1d1-5351135-images-thumbs&n=13);
+}
+.four{
+    background-image: url(https://avatars.mds.yandex.net/i?id=de9eab9b323efdcfd0452c8942d155e041916ff1-5294211-images-thumbs&n=13);
+}
+.fifty{
+    background-image: url(https://avatars.mds.yandex.net/i?id=d6b616aa106b970d18c42e7e34129ac2e7c82e64-4080492-images-thumbs&n=13);
+}
+.six{
+    background-image: url(https://avatars.mds.yandex.net/i?id=d5c2a429dfe4d764a1ab8fea7605bcc3ed89a2c9-11413071-images-thumbs&n=13);
+}
+.seven{
+    background-image: url(https://avatars.mds.yandex.net/i?id=598a18646df5837a200367751a5804fa7446940c-5276454-images-thumbs&n=13);
+}
+.eyt{
+    background-image: url(https://avatars.mds.yandex.net/i?id=5f94d8c5b16a14307c022ed85338fa6c5a3d622b-4055838-images-thumbs&n=13);
+}
